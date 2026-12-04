@@ -1,0 +1,9 @@
+name, facility, raw_materials, required_amount, seed_cost, sell_value, points, production_time, workload, yield, facility_level, environment
+frost_pine,Woodland, , ,4,74,1,2400, ,8,1, Adequate
+baby_ginger, Farmland, , ,4,74,1,2400, ,8,1, Adequate
+a1, Claw Game Cooker, waxing_moon_pepper;sea_salt, 8;23, ,1520,4, ,162,1,1,
+a2, Claw Game Cooker, moondew_radish;rock_candy, 8;1, ,2370,4, ,203,1,1,
+a3, Claw Game Cooker, moondew_radish;waxing_moon_pepper;fresh_water, 8;8;8, ,2150,8, ,203,1,1,
+a4, Claw Game Cooker, moondew_radish;waxing_moon_pepper;sea_salt, 8;8;23, ,2390,8, ,243,1,1,
+a5, Claw Game Cooker, moondew_radish;waxing_moon_pepper;cider_vinegar, 8;8;1, ,2290,8, ,203,1,1,
+a6, Claw Game Cooker, roasted_waxing_moon_pepper;moondew_radish_slices, 1;1, ,5290,8, ,405,1,1,
