@@ -28,11 +28,19 @@ function seasonAvailable(season, { simple, homeLevel }) {
 const harvestMoon = seasonById('harvest_moon_festival');
 
 test('an ended season is never offered or planned with', () => {
-    assert.equal(harvestMoon.over, true, 'the Harvest Moon Festival has ended');
-    assert.ok(!RUNNING_SEASONS.includes(harvestMoon));
-    // A stale pick from an old save or a shared link falls back to a running season.
-    assert.notEqual(runningSeason('harvest_moon_festival')?.id, 'harvest_moon_festival');
-    assert.equal(runningSeason('harvest_moon_festival').id, DEFAULT_SEASON);
+    const ended = SEASONS.find(s => s.over);
+    if (ended) {
+        assert.ok(!RUNNING_SEASONS.includes(ended));
+        // A stale pick from an old save or a shared link falls back to a running season.
+        assert.notEqual(runningSeason(ended.id)?.id, ended.id);
+        assert.equal(runningSeason(ended.id).id, DEFAULT_SEASON);
+    } else {
+        // Every enabled season can be picked individually (one at a time) in the selector.
+        for (const season of SEASONS) {
+            assert.ok(RUNNING_SEASONS.includes(season));
+            assert.equal(runningSeason(season.id).id, season.id);
+        }
+    }
     assert.equal(runningSeason('no_such_event').id, DEFAULT_SEASON);
 });
 

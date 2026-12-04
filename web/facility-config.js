@@ -218,7 +218,7 @@ export const SEASONS = [
             { name: 'a4' },
             { name: 'a5' },
             { name: 'a6' },
-            { name: 'a6' },
+            { name: 'a7' },
         ],
     },
     {
@@ -228,7 +228,6 @@ export const SEASONS = [
         currency: 'Weird Jelly Beans',
         points: 'Whimsy Points',
         minHomeLevel: 10,
-        over: true,
         hint: "A seasonal event with its own currency, Weird Jelly Beans, which buys the season's seeds. Keeping enough beans on hand is up to you; plans show how much their seeds use. Its crops only grow under a Sunlamp. Season items also earn Whimsy Points, which you can rank under Priorities.",
         budgetLabel: 'Weird Jelly Beans you can spend on seeds a day',
         // Formula Notes bought in the Whimsy Shop; plans only use the ones the player ticks. The
@@ -254,7 +253,6 @@ export const SEASONS = [
         currency: 'Moonray Wheat',
         points: 'Harvest Moon Points',
         minHomeLevel: 10,
-        over: true,
         hint: "A seasonal event with its own currency, Moonray Wheat, which buys the season's seeds. Keeping enough wheat on hand is up to you; plans show how much their seeds use. Season items also earn Harvest Moon Points, which you can rank under Priorities.",
         budgetLabel: 'Moonray Wheat you can spend on seeds a day',
         // Recipes unlocked with Recipe Notes; plans only use the ones the player ticks. The

@@ -1,9 +1,12 @@
 name, facility, raw_materials, required_amount, seed_cost, sell_value, points, production_time, workload, yield, facility_level, environment
 frost_pine,Woodland, , ,4,74,1,2400, ,8,1, Adequate
 baby_ginger, Farmland, , ,4,74,1,2400, ,8,1, Adequate
-a1, Claw Game Cooker, waxing_moon_pepper;sea_salt, 8;23, ,1520,4, ,162,1,1,
-a2, Claw Game Cooker, moondew_radish;rock_candy, 8;1, ,2370,4, ,203,1,1,
-a3, Claw Game Cooker, moondew_radish;waxing_moon_pepper;fresh_water, 8;8;8, ,2150,8, ,203,1,1,
-a4, Claw Game Cooker, moondew_radish;waxing_moon_pepper;sea_salt, 8;8;23, ,2390,8, ,243,1,1,
-a5, Claw Game Cooker, moondew_radish;waxing_moon_pepper;cider_vinegar, 8;8;1, ,2290,8, ,203,1,1,
-a6, Claw Game Cooker, roasted_waxing_moon_pepper;moondew_radish_slices, 1;1, ,5290,8, ,405,1,1,
+a1, Claw Game Cooker, magic_pumpkin;sea_salt, 8;23, ,1180,8, ,135,1,4,
+a2, Claw Game Cooker, sea_salt_roasted_pumpkin;candied_lanternfruit, 1;1, ,4430,4, ,338,1,2,
+a3, Claw Game Cooker, magic_pumpkin;milled_rice, 8;1, ,1120,10, ,135,1,2,
+a4, Claw Game Cooker, magic_pumpkin,8, ,650,8, ,68,1,4,
+a5, Claw Game Cooker, memory_lanternfruit;cotton_thread, 8;1, ,1220,8, ,135,1,4,
+a6, Claw Game Cooker, memory_lantern;magic_pumpkin_lantern, 1;1, ,2710,4, ,243,1,5,
+a7, Claw Game Cooker, memory_lanternfruit;fresh_water, 8;8, ,1180,10, ,135,1,2,
+a8, Claw Game Cooker, memory_lanternfruit;rock_candy, 8;1, ,2260,8, ,203,1,2,
+a9, Claw Game Cooker, magic_pumpkin;memory_lanternfruit;fresh_water, 8;8;8, ,1830,20, ,203,1,3,
