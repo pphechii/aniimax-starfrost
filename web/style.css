@@ -21,7 +21,7 @@
     --error: #ef6b68;
     --warning: #f0b35a;
     --radius: 12px;
-    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-body: "IBM Plex Sans Thai", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --font-mono: "Courier New", Courier, monospace;
 }
 
@@ -3022,4 +3022,35 @@ tr:hover .skip-row,
     .tip-card:not([hidden]) {
         animation: none;
     }
+}
+
+button,
+input,
+select,
+textarea,
+.layout-svg text {
+    font-family: var(--font-body);
+}
+
+
+html[lang="th"] body {
+    line-height: 1.65;
+}
+
+html[lang="th"] th,
+html[lang="th"] .summary-label,
+html[lang="th"] .assume-title,
+html[lang="th"] .facility-category-title {
+    letter-spacing: 0;
+}
+
+html[lang="th"] [data-tooltip]::after,
+html[lang="th"] .tip-card {
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+html[lang="th"] .ability-name {
+    font-size: 0.68rem;
+    line-height: 1.35;
 }
