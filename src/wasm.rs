@@ -190,6 +190,15 @@ fn embedded_season_items(id: &str) -> Vec<ProductionItem> {
     season
 }
 
+/// Wood Blocks yielded per harvest by a Woodland plot at `level`, read from the embedded
+/// regular Woodland items so season trees follow `woodland.csv` automatically.
+fn woodland_byproduct_at(items: &[ProductionItem], level: u32) -> Option<(String, u32)> {
+    items
+        .iter()
+        .filter(|i| i.facility == "Woodland" && i.season.is_none() && i.byproduct.is_some() && i.facility_level <= level)
+        .max_by_key(|i| i.facility_level)
+        .and_then(|i| i.byproduct.clone())
+}
 /// Get embedded production data.
 /// This embeds the CSV data directly into the WASM binary.
 fn get_embedded_items() -> Vec<ProductionItem> {
@@ -1716,8 +1725,27 @@ impl PreparedInput {
         let mut items = get_embedded_items();
         if let Some(id) = input.season.as_deref() {
             let mut season = embedded_season_items(id);
-            for terms in season.iter_mut().filter_map(|item| item.season.as_mut()) {
-                terms.currency_per_day = input.season_currency_per_day.map(|budget| budget.max(0.0));
+            let woodland_byproduct = input.facilities.get("Woodland").and_then(|tiers| {
+                let mut total_plots = 0_u64;
+                let mut total_blocks = 0_u64;
+                for t in tiers.iter().filter(|t| t.count > 0) {
+                    if let Some((_, amt)) = woodland_byproduct_at(&items, t.level) {
+                        total_plots += u64::from(t.count);
+                        total_blocks += u64::from(t.count) * u64::from(amt);
+                    }
+                }
+                (total_plots > 0).then(|| {
+                    let avg = u32::try_from((total_blocks + total_plots / 2) / total_plots).unwrap_or(u32::MAX);
+                    ("Wood Blocks".to_string(), avg)
+                })
+            });
+            for item in &mut season {
+                if let Some(terms) = item.season.as_mut() {
+                    terms.currency_per_day = input.season_currency_per_day.map(|budget| budget.max(0.0));
+                }
+                if item.facility == "Woodland" {
+                    item.byproduct = woodland_byproduct.clone();
+                }
             }
             items.extend(season);
         }
@@ -2038,10 +2066,15 @@ struct RecipeInfo {
 /// nothing in particular (the caller groups by facility); used by the facilities reference page.
 #[wasm_bindgen]
 pub fn get_all_items() -> String {
-    let mut items = get_embedded_items();
+let mut items = get_embedded_items();
     let mut season_of: std::collections::HashMap<String, &str> = std::collections::HashMap::new();
     for (id, _) in crate::data::SEASON_FILES {
-        let season = embedded_season_items(id);
+        let mut season = embedded_season_items(id);
+        for item in &mut season {
+            if item.facility == "Woodland" && item.byproduct.is_none() {
+                item.byproduct = woodland_byproduct_at(&items, item.facility_level);
+            }
+        }
         season_of.extend(season.iter().map(|item| (item.name.clone(), id)));
         items.extend(season);
     }

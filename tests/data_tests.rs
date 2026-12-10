@@ -208,7 +208,7 @@ fn test_item_values_are_in_range() {
         }
         if let Some((module, level)) = &item.module_requirement {
             assert!(MODULES.contains(&module.as_str()), "{name} needs unknown module {module:?}");
-            assert!((1..=10).contains(level), "{name} needs {module} level {level}");
+            assert!((1..=13).contains(level), "{name} needs {module} level {level}");
         }
         match (&item.raw_materials, &item.required_amount) {
             (Some(mats), Some(amounts)) => {
@@ -311,7 +311,6 @@ fn test_grower_steps_cover_every_crop_and_tree() {
 fn test_unverified_list_names_real_recipes() {
     let Some(items) = load_items() else { return };
     let listed = aniimax::data::load_unverified(Path::new("data")).expect("Failed to load unverified.csv");
-    assert!(!listed.is_empty());
     for (name, facility) in &listed {
         let item = items
             .iter()

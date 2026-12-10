@@ -219,12 +219,45 @@ glowfruit_lantern_set, Crafting Table, Artisanship,3
 gleam_fruit_nectar, Bouncy Brew Keg, Water,2
 candied_lanternfruit, Pickling Jar, Dark,2
 golden_lantern_pumpkin_soup, Simmering Pot, Fire,2
-a1, Claw Game Cooker, Fire,2
-a2, Claw Game Cooker, Fire,2
-a3, Claw Game Cooker, Fire,2
-a4, Claw Game Cooker, Fire,2
-a5, Claw Game Cooker, Fire,2
-a6, Claw Game Cooker, Fire,2
-a7, Claw Game Cooker, Fire,2
-a8, Claw Game Cooker, Fire,2
-a9, Claw Game Cooker, Fire,2
+pine_needle_ginger_candy,Blazing Stove,Fire,1
+pine_needle_ginger_tea,Bouncy Brew Keg,Water,1
+pine_needle_wreath,Crafting Table,Artisanship,1
+ginger_dye,Carousel Mill,Wind,1
+gingerbread_base,Blazing Stove,Fire,1
+ginger_yellow_scarf,Joy Wheel Loom,Wind,1
+gingerbread_man_stocking,Joy Wheel Loom,Wind,1
+gingerbread_man,Claw Game Cooker,Fire,1
+pine_needle_gingerbread_house,Crafting Table,Artisanship,1
+cedarwood_incense,Phonolfactory Table,Perfumery,1
+pine_needle_dye,Carousel Mill,Wind,1
+pine_needle_coaster,Joy Wheel Loom,Wind,1
+honey,Dewy House,Leisure,3
+quick_petals,Nimbus Bed,Leisure,3
+quick_sweet_cone,Tidewhisper Sandcastle,Leisure,3
+shimmering_conch_shards,Tidewhisper Sandcastle,Leisure,3
+quick_shimmering_conch_shards,Tidewhisper Sandcastle,Leisure,3
+ground_coffee,Carousel Mill,Wind,3
+shimmering_conch_sand,Carousel Mill,Wind,3
+starfruit_bread,Claw Game Cooker,Fire,3
+cocoa_sorghum_cookies,Claw Game Cooker,Fire,3
+honey_coffee_bread,Claw Game Cooker,Fire,3
+dried_starfruit,Jukebox Dryer,Dark,3
+coffee_beans,Jukebox Dryer,Dark,3
+savory_crystal_jelly_salad,Blazing Stove,Fire,3
+sorghum_flatbread,Blazing Stove,Fire,3
+sweet_and_savory_mashed_potatoes,Blazing Stove,Fire,3
+iced_americano,Bouncy Brew Keg,Water,3
+mocha_cone,Bouncy Brew Keg,Water,3
+honey_starfruit_juice,Bouncy Brew Keg,Water,3
+starfruit_jam,Simmering Pot,Fire,3
+mocha_sauce,Simmering Pot,Fire,3
+crystal_jelly,Simmering Pot,Fire,3
+honey_balm,Phonolfactory Table,Perfumery,3
+shimmering_conch_powder,Phonolfactory Table,Perfumery,3
+salt_preserved_starfruit,Pickling Jar,Dark,3
+coffee_honey,Pickling Jar,Dark,3
+shimmering_conch_shawl,Joy Wheel Loom,Wind,3
+shimmering_conch_cushion,Joy Wheel Loom,Wind,3
+premium_shimmering_conch_cushion,Joy Wheel Loom,Wind,3
+faux_wood_frame,Woodworking Bench,Artisanship,3
+ceramoclast_component,Chimney Kiln,Fire,3
